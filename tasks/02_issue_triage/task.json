@@ -1,0 +1,5 @@
+{
+  "id": "02_issue_triage",
+  "title": "Triage ten sample issues against a fixed label set",
+  "input": "input/issues.csv"
+}

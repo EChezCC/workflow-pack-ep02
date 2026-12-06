@@ -1,0 +1,7 @@
+{
+  "min_bytes": 200,
+  "must_match": ["changelog"],
+  "min_bullets": 3,
+  "min_keywords": 5,
+  "keywords": ["init", "search", "export", "config", "windows", "timeout", "token"]
+}

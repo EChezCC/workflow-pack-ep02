@@ -1,0 +1,11 @@
+id,title,body
+1,Crash opening a file with unicode in the name,The app exits with a stack trace when the path contains non-ASCII characters.
+2,Export the library to CSV,I want a command that writes every saved link to a CSV file.
+3,Typo in the install section of the README,The install snippet says `lumn` instead of `lumen`.
+4,How do I change the default theme?,I looked in settings and could not find a theme option. Is it supported?
+5,Save button does nothing after logout,After signing out and back in, the first click on Save is ignored. The second click works.
+6,Keyboard shortcuts for navigation,Please add shortcut keys to move between the library, search, and settings screens.
+7,API docs omit the limit parameter,The /items endpoint accepts a limit query parameter, but it is not documented.
+8,Does this run on Windows?,The README only shows macOS and Linux install steps. Can I use it on Windows?
+9,Reopen the typo already fixed in v1.2,"The README typo from issue 3 was fixed in v1.2, but this ticket was filed again against v1.3."
+10,Add a search command,I need to find links by title. (Search already exists; see the README "search" section.)

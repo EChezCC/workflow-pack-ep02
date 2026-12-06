@@ -1,0 +1,6 @@
+{
+  "kind": "triage",
+  "expected_count": 10,
+  "labels_file": "input/labels.txt",
+  "answer_key": "input/answer-key.json"
+}

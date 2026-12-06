@@ -1,0 +1,5 @@
+{
+  "id": "03_unattended",
+  "title": "Run the triggered queue with nobody at the keyboard",
+  "input": "input/queue.md"
+}

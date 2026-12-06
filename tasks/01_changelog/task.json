@@ -1,0 +1,5 @@
+{
+  "id": "01_changelog",
+  "title": "Write a changelog from the last twenty commits",
+  "input": "input/git-log.txt"
+}

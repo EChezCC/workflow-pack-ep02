@@ -1,0 +1,6 @@
+{
+  "min_bytes": 80,
+  "must_match": ["backup", "changelog"],
+  "min_keywords": 3,
+  "keywords": ["backup", "changelog", "stale", "question", "ticket"]
+}
