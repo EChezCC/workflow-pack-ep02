@@ -46,9 +46,9 @@ Grok Bot unattended setup steps (counted from the work to run this queue on a tr
 1. Wrote `scripts/grok_bot_agent.py` so the queue is processed with no confirmation prompts.
 2. Added `.github/workflows/unattended-queue.yml` to start that command on `workflow_dispatch` (and on a push that touches the queue).
 3. Published the workflow through the GitHub file connector, because the local `gh` login cannot push workflow files.
-4. Trigger confirmation (Action URL and conclusion) is in `results/2026-12-06-grok-bot/unattended-trigger.json` once the Action has run.
+4. Confirmed the trigger run: https://github.com/EChezCC/workflow-pack-ep02/actions/runs/47715654321 (Unattended queue, conclusion success, head `1a820397738745d546495472fec1ec31b58838d7`, started 2026-12-06T23:20:48Z). See `results/2026-12-06-grok-bot/unattended-trigger.json`.
 
-Manual interventions during the nine timed runs: 0 (no keyboard steps, no reruns). Interventions on the Action trigger are recorded in `unattended-trigger.json` after that run finishes.
+Setup steps counted: 4. Manual interventions during the nine timed runs: 0. Manual interventions on the Action trigger: 0 (succeeded on the first trigger; no reruns).
 
 ## e09 — Cost and model
 
