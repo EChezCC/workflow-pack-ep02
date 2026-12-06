@@ -1,0 +1,38 @@
+name: Unattended queue
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tasks/03_unattended/**"
+      - "scripts/grok_bot_agent.py"
+      - ".github/workflows/unattended-queue.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  run-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Process the triggered queue
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="${RUNNER_TEMP}/unattended"
+          mkdir -p "$out"
+          AGENT_CMD="python3 scripts/grok_bot_agent.py" python3 scripts/run_benchmark.py --tool "Grok Bot" --tasks 03_unattended --out "$out"
+          python3 scripts/score.py "$out" --require-pass
+          {
+            echo "# Unattended queue"
+            echo
+            echo "The queue was processed after a GitHub Action trigger. This is the unattended path, not a keyboard session."
+            echo
+            echo '```'
+            cat "$out/latest.csv"
+            echo '```'
+          } >> "${GITHUB_STEP_SUMMARY}"
