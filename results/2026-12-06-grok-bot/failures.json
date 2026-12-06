@@ -1,0 +1,8 @@
+{
+  "recorded_at_utc": "2026-12-06T23:17:24Z",
+  "head_at_run": "8d9890f6f8ae825f227c0bfbb1a36d8b883b9936",
+  "errors": [],
+  "timeouts": [],
+  "retries": [],
+  "statement": "zero — no errors, timeouts, or retries occurred across the nine Grok Bot runs (three fixtures, three runs each). Every exit code was 0 and every checks_failed field was empty."
+}

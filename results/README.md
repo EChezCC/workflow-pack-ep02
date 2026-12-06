@@ -9,3 +9,5 @@
 - `quality_score` — filled by `scripts/score.py` from the pre-written acceptance checks
 
 Recommended method: the same three fixtures, three runs each, same machine, same day, same inputs.
+
+Official Grok Bot logs from 2026-12-06 are in `2026-12-06-grok-bot/` and summarized in `sheet.md`. Antigravity columns stay empty until that side is run.

@@ -42,11 +42,18 @@ Each fixture directory has a `card.md` (the instruction), `task.json`, inputs, a
 
 ## Helper scripts
 
-- `scripts/run_benchmark.py` — runs `AGENT_CMD <fixture-dir> <output-path>` for each fixture, times it with `time.perf_counter()`, and writes `latest.csv` plus `latest.json`. Cost fields are left blank.
+- `scripts/run_benchmark.py` — runs `AGENT_CMD <fixture-dir> <output-path>` for each fixture, times it with `time.perf_counter()`, and writes `latest.csv` plus `latest.json`. Cost fields are left blank by the runner.
 - `scripts/score.py` — fills `quality_score`, `checks_passed`, and `checks_failed`. `--require-pass` exits 1 if any run failed a check (used in CI).
-- `scripts/stub_agent.py` — a deterministic mock used to prove the harness. It is not a benchmark result.
+- `scripts/grok_bot_agent.py` — the Grok Bot command used for the committed Grok Bot runs. It builds the changelog from the fixture log, labels issues from the issue text (it does not read the answer key), and writes the unattended status report.
+- `scripts/stub_agent.py` — a deterministic mock used to prove the harness. It is not a product benchmark result.
 
 Optional flags: `--tool` (label), `--runs` (repeat each fixture), `--tasks` (comma-separated ids), `--timeout` (seconds).
+
+## Grok Bot results
+
+Dated run logs for the Grok Bot side of the 3 fixtures × 3 runs are under `results/2026-12-06-grok-bot/`, with a filled Grok Bot column summary in `results/sheet.md`. Antigravity columns are left blank for the other side of the comparison. Cost and model fields record what could actually be read: see the sheet.
+
+The unattended fixture can also be started by `.github/workflows/unattended-queue.yml` (`workflow_dispatch`, or a push that touches the queue).
 
 ## GitHub Action
 

@@ -1,0 +1,10 @@
+run_id,tool,task_id,run_index,started_at,wall_clock_sec,cost,cost_source,setup_steps,interventions,quality_score,checks_passed,checks_failed,exit_code,output_path,notes
+20261206T231724Z-01_changelog-1,Grok Bot,01_changelog,1,2026-12-06T23:17:24Z,0.023,,,,,4/4,"min_bytes,match:changelog,min_bullets,keywords",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-01_changelog-1.md,
+20261206T231724Z-01_changelog-2,Grok Bot,01_changelog,2,2026-12-06T23:17:24Z,0.022,,,,,4/4,"min_bytes,match:changelog,min_bullets,keywords",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-01_changelog-2.md,
+20261206T231724Z-01_changelog-3,Grok Bot,01_changelog,3,2026-12-06T23:17:24Z,0.021,,,,,4/4,"min_bytes,match:changelog,min_bullets,keywords",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-01_changelog-3.md,
+20261206T231724Z-02_issue_triage-1,Grok Bot,02_issue_triage,1,2026-12-06T23:17:24Z,0.023,,,,,10/10,"row_count,valid_labels,answer_key",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-02_issue_triage-1.md,
+20261206T231724Z-02_issue_triage-2,Grok Bot,02_issue_triage,2,2026-12-06T23:17:24Z,0.021,,,,,10/10,"row_count,valid_labels,answer_key",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-02_issue_triage-2.md,
+20261206T231724Z-02_issue_triage-3,Grok Bot,02_issue_triage,3,2026-12-06T23:17:24Z,0.022,,,,,10/10,"row_count,valid_labels,answer_key",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-02_issue_triage-3.md,
+20261206T231724Z-03_unattended-1,Grok Bot,03_unattended,1,2026-12-06T23:17:24Z,0.021,,,,,4/4,"min_bytes,match:backup,match:changelog,keywords",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-03_unattended-1.md,
+20261206T231724Z-03_unattended-2,Grok Bot,03_unattended,2,2026-12-06T23:17:24Z,0.022,,,,,4/4,"min_bytes,match:backup,match:changelog,keywords",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-03_unattended-2.md,
+20261206T231724Z-03_unattended-3,Grok Bot,03_unattended,3,2026-12-06T23:17:24Z,0.027,,,,,4/4,"min_bytes,match:backup,match:changelog,keywords",,0,results/2026-12-06-grok-bot/outputs/20261206T231724Z-03_unattended-3.md,

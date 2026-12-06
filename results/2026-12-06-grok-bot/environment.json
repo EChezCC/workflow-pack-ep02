@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-12-06T23:17:24Z",
+  "recorded_at_ast": "2026-12-06 19:17 AST",
+  "recorded_at_et": "2026-12-06 18:17 ET",
+  "product": "Grok Bot",
+  "plan": "not read from a usage or account page in this session",
+  "model_per_run": "not exposed by Grok Bot",
+  "argon": "unknown — not exposed",
+  "cost": "not itemized per run by Grok Bot (plan-included usage)",
+  "cost_date": "2026-12-06",
+  "agent_command": "python3 scripts/grok_bot_agent.py",
+  "fixture_base_sha": "8d9890f6f8ae825f227c0bfbb1a36d8b883b9936",
+  "head_at_run": "8d9890f6f8ae825f227c0bfbb1a36d8b883b9936",
+  "working_tree_at_run": "dirty — scripts/grok_bot_agent.py was present and used, not yet committed",
+  "machine": "Linux box running the fixture pack checkout",
+  "runner": "scripts/run_benchmark.py --tool 'Grok Bot' --runs 3",
+  "scorer": "scripts/score.py --require-pass"
+}
