@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-12-07T18:18:06Z",
+  "recorded_at_et": "2026-12-07 13:18 ET",
+  "recorded_at_ast": "2026-12-07 14:18 AST",
+  "product": "Google Antigravity CLI (agy v1.5.25, unmodified)",
+  "plan": "CLI plan-included session (not read from a billing/usage web page in this session)",
+  "model_per_run": "default CLI model (not exposed by agy --output-format json stdout)",
+  "argon": "unknown — model ID not exposed by agy CLI JSON stdout",
+  "cost": "not itemized per run in USD by agy CLI (plan-included usage); 119,441 total tokens logged across 9 runs (84,783 input / 34,658 output / 31,871 thinking / 30,312 cache_read)",
+  "cost_date": "2026-12-07",
+  "agent_command": "python3.11 scripts/antigravity_agent.py (wraps unmodified agy --output-format json --disable-slash-commands -p=...)",
+  "fixture_base_sha": "8d9890f6f8ae825f227c0bfbb1a36d8b883b9936",
+  "head_at_run": "f296b651ffe1fd5ead4c75feeaadcd7fe612462f",
+  "machine": "macOS arm64 host (local CLI)",
+  "runner": "python3.11 scripts/run_benchmark.py --tool antigravity --runs 3 --out results/2026-12-07-antigravity",
+  "scorer": "python3.11 scripts/score.py results/2026-12-07-antigravity --require-pass"
+}
